@@ -1,6 +1,6 @@
 docker-compose of php api
 
-version: "3.7"
+`version: "3.7"
 services:
 
   #PHP Service
@@ -65,4 +65,4 @@ networks:
 volumes:
   dbdata:
     driver: local
-
+`
